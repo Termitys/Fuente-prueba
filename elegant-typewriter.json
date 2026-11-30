@@ -1,0 +1,23 @@
+{
+  "spec": 1,
+  "name": "Elegant Typewriter",
+  "main": {
+    "SourceSans3-Regular": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Regular.ttf",
+    "SourceSans3-Medium": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Regular.ttf",
+    "SourceSans3-Semibold": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Bold.ttf",
+    "SourceSans3-Bold": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Bold.ttf",
+    "SourceSans3-Italic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "SourceSans3-MediumItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "SourceSans3-SemiboldItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "SourceSans3-BoldItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "ggsans-Normal": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Regular.ttf",
+    "ggsans-Medium": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Regular.ttf",
+    "ggsans-Semibold": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Bold.ttf",
+    "ggsans-Bold": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Bold.ttf",
+    "ggsans-NormalItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "ggsans-MediumItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "ggsans-SemiboldItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "ggsans-BoldItalic": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Italic.ttf",
+    "ggmono-Normal": "https://github.com/Termitys/Fuente-prueba/raw/refs/heads/main/ELEGANT%20TYPEWRITER%20Light.ttf"
+  }
+}
